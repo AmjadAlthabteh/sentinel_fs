@@ -1,0 +1,51 @@
+# build directories
+build/
+bin/
+obj/
+out/
+
+# cmake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# compiled binaries
+sentinelfs
+sentinelfs.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# visual studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.user
+
+# vscode
+.vscode/
+*.code-workspace
+
+# clion / jetbrains
+.idea/
+cmake-build-*/
+
+# sentinel test data
+.sentinel/
+data/
+
+# logs and temp files
+*.log
+*.tmp
+
+# os files
+.DS_Store
+Thumbs.db
