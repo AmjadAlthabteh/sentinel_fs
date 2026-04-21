@@ -1,0 +1,72 @@
+# SentinelFS Ignore Patterns
+# similar to .gitignore - patterns for files/directories to skip
+
+# sentinel's own data (always ignored by default)
+.sentinel/
+
+# version control
+.git/
+.svn/
+.hg/
+
+# build artifacts
+build/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# ide and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+vendor/
+
+# logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# large media files (optional)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.iso
+
+# compressed archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# sensitive data
+.env
+secrets/
+credentials.json
+*.key
+*.pem
+
+# os-specific
+.AppleDouble
+.LSOverride
+desktop.ini
+$RECYCLE.BIN/
